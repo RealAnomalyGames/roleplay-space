@@ -1,1 +1,111 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#191920">
+    <meta name="description" content="Create characters and explore your own roleplaying stories.">
+    <title>Roleplay Space</title>
+    <link rel="icon" href="assets/images/logo.svg">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <a href="index.html" class="brand">
+            <img src="assets/images/logo.svg" alt="">
+            <span>Roleplay Space</span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
+        <nav class="navigation">
+            <a href="index.html" class="active">Home</a>
+            <a href="pages/characters.html">My Characters</a>
+            <a href="pages/create-character.html">Create Character</a>
+            <a href="pages/settings.html">Settings</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">YOUR PERSONAL ROLEPLAY SPACE</span>
+                <h1>Your stories.<br> Your characters.</h1>
+                <p>
+                    Create characters, explore conversations, and
+                    bring your imagination to life.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="button primary"
+                       href="pages/characters.html">My Characters</a>
+                    <a class="button secondary"
+                       href="pages/create-character.html">Create Character</a>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="hero-symbol">✦</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">YOUR WORKSPACE</span>
+                    <h2>Overview</h2>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <article class="stat-card">
+                    <span class="stat-icon">♙</span>
+                    <span class="stat-number" id="character-count">0</span>
+                    <span class="stat-label">Characters</span>
+                </article>
+
+                <article class="stat-card">
+                    <span class="stat-icon">▤</span>
+                    <span class="stat-number" id="conversation-count">0</span>
+                    <span class="stat-label">Conversations</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">GET STARTED</span>
+                    <h2>What would you like to do?</h2>
+                </div>
+            </div>
+
+            <div class="action-grid">
+                <a href="pages/create-character.html" class="action-card">
+                    <span class="action-icon">＋</span>
+                    <h3>Create a character</h3>
+                    <p>Bring a new character into existence.</p>
+                    <span class="card-arrow">→</span>
+                </a>
+
+                <a href="pages/characters.html" class="action-card">
+                    <span class="action-icon">♙</span>
+                    <h3>Manage characters</h3>
+                    <p>View and manage your existing characters.</p>
+                    <span class="card-arrow">→</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <span>Roleplay Space</span>
+        <span>Made for your imagination.</span>
+    </footer>
+</body>
+</html>
