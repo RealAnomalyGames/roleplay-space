@@ -1,1 +1,56 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Characters - Roleplay Space</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/app.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <a href="../index.html" class="brand">
+            <img src="../assets/images/logo.svg" alt="">
+            <span>Roleplay Space</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+        <nav class="navigation">
+            <a href="../index.html">Home</a>
+            <a href="characters.html" class="active">My Characters</a>
+            <a href="create-character.html">Create Character</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </header>
+
+    <main class="container page-content">
+        <div class="page-heading">
+            <div>
+                <span class="eyebrow">YOUR COLLECTION</span>
+                <h1>My Characters</h1>
+                <p>Your characters are stored privately on this device.</p>
+            </div>
+            <a href="create-character.html" class="button primary">
+                + Create Character
+            </a>
+        </div>
+
+        <div id="character-list" class="character-grid"></div>
+
+        <div id="empty-characters" class="empty-state">
+            <div class="empty-icon">♙</div>
+            <h2>No characters yet</h2>
+            <p>Create your first character to get started.</p>
+            <a href="create-character.html" class="button primary">
+                Create Character
+            </a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <span>Roleplay Space</span>
+        <span>Made for your imagination.</span>
+    </footer>
+</body>
+</html>
