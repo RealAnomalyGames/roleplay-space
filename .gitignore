@@ -1,0 +1,13 @@
+
+# Roleplay Space model checkpoints
+model/checkpoints/*.pt
+model/checkpoints/*.pth
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Prepared datasets
+model/data/prepared.jsonl
