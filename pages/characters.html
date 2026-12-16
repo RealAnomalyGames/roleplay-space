@@ -1,10 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#191920">
     <title>My Characters - Roleplay Space</title>
+    <link rel="icon" href="../assets/images/logo.svg">
     <link rel="stylesheet" href="../assets/css/style.css">
     <script src="../assets/js/app.js" defer></script>
 </head>
@@ -14,8 +15,10 @@
             <img src="../assets/images/logo.svg" alt="">
             <span>Roleplay Space</span>
         </a>
+
         <button class="menu-toggle" aria-label="Toggle navigation"
                 aria-expanded="false">☰</button>
+
         <nav class="navigation">
             <a href="../index.html">Home</a>
             <a href="characters.html" class="active">My Characters</a>
@@ -29,8 +32,12 @@
             <div>
                 <span class="eyebrow">YOUR COLLECTION</span>
                 <h1>My Characters</h1>
-                <p>Your characters are stored privately on this device.</p>
+                <p>
+                    Manage your personal characters.
+                    They are stored locally in this browser.
+                </p>
             </div>
+
             <a href="create-character.html" class="button primary">
                 + Create Character
             </a>
@@ -38,10 +45,16 @@
 
         <div id="character-list" class="character-grid"></div>
 
-        <div id="empty-characters" class="empty-state">
+        <div id="empty-characters" class="empty-state" hidden>
             <div class="empty-icon">♙</div>
+
             <h2>No characters yet</h2>
-            <p>Create your first character to get started.</p>
+
+            <p>
+                Your collection is empty.
+                Create your first character to get started.
+            </p>
+
             <a href="create-character.html" class="button primary">
                 Create Character
             </a>
