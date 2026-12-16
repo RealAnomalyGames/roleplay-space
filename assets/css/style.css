@@ -535,3 +535,135 @@ textarea {
         width: 100%;
     }
 }
+
+
+/* ==========================================
+   M2 - CHARACTER MANAGEMENT
+========================================== */
+
+.character-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: border-color .2s;
+}
+
+.character-card:hover {
+    border-color: var(--accent);
+}
+
+.character-card > img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    background: var(--surface-light);
+}
+
+.character-placeholder {
+    width: 100%;
+    height: 210px;
+    display: grid;
+    place-items: center;
+    background: var(--surface-light);
+    color: #a995ee;
+    font-size: 65px;
+}
+
+.character-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 18px;
+}
+
+.character-card-content h3 {
+    font-size: 18px;
+    overflow-wrap: anywhere;
+}
+
+.character-card-content p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.character-message-preview {
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    font-style: italic;
+}
+
+.character-card-actions {
+    display: flex;
+    gap: 9px;
+    margin-top: auto;
+    padding-top: 18px;
+}
+
+.character-card-actions .button {
+    flex: 1;
+    font-size: 12px;
+    padding: 9px;
+}
+
+.character-card .button.danger {
+    border: none;
+}
+
+.image-preview {
+    width: 100%;
+    min-height: 170px;
+    max-height: 300px;
+    background: var(--surface-light);
+    border: 1px dashed var(--border);
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    color: var(--muted);
+}
+
+.image-preview img {
+    display: block;
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+}
+
+#character-image {
+    cursor: pointer;
+}
+
+#description-count {
+    font-variant-numeric: tabular-nums;
+}
+
+.empty-state[hidden] {
+    display: none;
+}
+
+.error-banner {
+    position: relative;
+    padding: 14px;
+    background: #682c38;
+    color: white;
+    text-align: center;
+    z-index: 100;
+}
+
+@media (max-width: 500px) {
+    .character-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .character-card > img,
+    .character-placeholder {
+        height: 230px;
+    }
+}
