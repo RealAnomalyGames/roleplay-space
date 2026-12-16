@@ -1,23 +1,86 @@
 
-<section class="settings-card">
-    <h2>Storage</h2>
-    <p>
-        Characters are stored in this browser's IndexedDB database.
-        They are not published or shared with other users.
-    </p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Roleplay Space</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/app.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <a href="../index.html" class="brand">
+            <img src="../assets/images/logo.svg" alt="">
+            <span>Roleplay Space</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+        <nav class="navigation">
+            <a href="../index.html">Home</a>
+            <a href="characters.html">My Characters</a>
+            <a href="create-character.html">Create Character</a>
+            <a href="settings.html" class="active">Settings</a>
+        </nav>
+    </header>
 
-    <div class="settings-row">
-        <span>Characters stored</span>
-        <strong id="settings-character-count">0</strong>
-    </div>
+    <main class="container page-content narrow">
+        <div class="page-heading">
+            <div>
+                <span class="eyebrow">PREFERENCES</span>
+                <h1>Settings</h1>
+                <p>Manage your local Roleplay Space data.</p>
+            </div>
+        </div>
 
-    <div class="settings-row">
-        <span>Conversations stored</span>
-        <strong id="settings-conversation-count">0</strong>
-    </div>
+        <section class="settings-card">
+            <h2>Storage</h2>
+            <p>Your characters are currently stored locally in this browser.</p>
+            <div class="settings-row">
+                <span>Characters stored</span>
+                <strong id="settings-character-count">0</strong>
+            </div>
+            <div class="settings-row">
+                <span>Conversations stored</span>
+                <strong id="settings-conversation-count">0</strong>
+            </div>
+        </section>
 
-    <p class="muted">
-        Clearing browser data or changing browsers may remove access
-        to your characters. Export and synchronization are not yet available.
-    </p>
-</section>
+        <section class="settings-card danger-card">
+            <h2>Data management</h2>
+            <p>Delete all locally stored characters and conversations.</p>
+            <button id="clear-data" class="button danger">
+                Delete All Data
+            </button>
+        </section>
+
+        <section class="settings-card">
+            <h2>Storage</h2>
+            <p>
+                Characters are stored in this browser's IndexedDB database.
+                They are not published or shared with other users.
+            </p>
+
+            <div class="settings-row">
+                <span>Characters stored</span>
+                <strong id="settings-character-count">0</strong>
+            </div>
+
+            <div class="settings-row">
+                <span>Conversations stored</span>
+                <strong id="settings-conversation-count">0</strong>
+            </div>
+
+            <p class="muted">
+                Clearing browser data or changing browsers may remove access
+                to your characters. Export and synchronization are not yet available.
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <span>Roleplay Space</span>
+        <span>Made for your imagination.</span>
+    </footer>
+</body>
+</html>
