@@ -4,7 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#191920">
     <title>Create Character - Roleplay Space</title>
+    <link rel="icon" href="../assets/images/logo.svg">
     <link rel="stylesheet" href="../assets/css/style.css">
     <script src="../assets/js/app.js" defer></script>
 </head>
@@ -14,8 +16,10 @@
             <img src="../assets/images/logo.svg" alt="">
             <span>Roleplay Space</span>
         </a>
+
         <button class="menu-toggle" aria-label="Toggle navigation"
                 aria-expanded="false">☰</button>
+
         <nav class="navigation">
             <a href="../index.html">Home</a>
             <a href="characters.html">My Characters</a>
@@ -34,17 +38,31 @@
         </div>
 
         <form id="character-form" class="editor-form">
+
             <div class="form-group">
                 <label for="character-name">Character name</label>
-                <input id="character-name" type="text"
-                       maxlength="100" placeholder="Enter a name..."
-                       required>
+                <input
+                    id="character-name"
+                    type="text"
+                    maxlength="100"
+                    placeholder="Enter a character name..."
+                    required
+                >
             </div>
 
             <div class="form-group">
                 <label for="character-image">Character image</label>
-                <input id="character-image" type="file"
-                       accept="image/*">
+
+                <input
+                    id="character-image"
+                    type="file"
+                    accept="image/png,image/jpeg,image/webp,image/gif"
+                >
+
+                <span class="field-hint">
+                    PNG, JPEG, WebP, or GIF. Maximum file size: 5 MB.
+                </span>
+
                 <div id="image-preview" class="image-preview">
                     <span>Image preview</span>
                 </div>
@@ -52,9 +70,17 @@
 
             <div class="form-group">
                 <label for="character-message">First message</label>
-                <textarea id="character-message" rows="4"
-                    placeholder="Leave blank to generate a random opening message later."></textarea>
-                <span class="field-hint">Optional</span>
+
+                <textarea
+                    id="character-message"
+                    rows="5"
+                    placeholder="Write your character's opening message..."
+                ></textarea>
+
+                <span class="field-hint">
+                    Optional. Leave blank to allow the AI to generate
+                    a random opening message.
+                </span>
             </div>
 
             <div class="form-group">
@@ -62,15 +88,27 @@
                     <label for="character-description">
                         Character description
                     </label>
+
                     <span id="description-count">0 / 3000</span>
                 </div>
-                <textarea id="character-description" rows="9"
+
+                <textarea
+                    id="character-description"
+                    rows="10"
                     maxlength="3000"
-                    placeholder="Describe your character's personality, appearance, behavior, background, and other details..."></textarea>
+                    placeholder="Describe your character's personality, appearance, behavior, background, relationships, and other relevant information..."
+                ></textarea>
+
+                <span class="field-hint">
+                    Maximum 3,000 characters.
+                </span>
             </div>
 
             <div class="form-actions">
-                <a href="characters.html" class="button secondary">Cancel</a>
+                <a href="characters.html" class="button secondary">
+                    Cancel
+                </a>
+
                 <button type="submit" class="button primary">
                     Create Character
                 </button>
